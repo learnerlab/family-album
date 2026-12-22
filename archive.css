@@ -113,3 +113,11 @@ aside,.sheet,.detail{background:var(--cream);position:fixed;right:14px;top:14px;
 .recordPrint>small{display:block;text-align:center;color:#6b6459;font:500 10px/26px inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em}
 .piece:has(.recordPrint)>span{top:96%;color:#42453a}
 @media(max-width:700px){.kinBook{padding:140px 13px 192px}.kinParent strong{font-size:16px}.kinGroup{padding:13px 10px}.kinGrid{gap:14px}.kinPair{gap:5px}.kinBook h2{font-size:24px}}
+.handwriting{display:block;flex:1 1 auto;min-width:0;min-height:0;max-width:100%;width:100%;overflow:hidden}
+.thumb .handwriting,.preview .handwriting{height:100%;max-height:156px}
+.recordPrint .handwriting{height:100%;background:#f1efe9;filter:sepia(.17)}
+.page .handwriting{height:90%;flex:none}
+.book .thumb:has(.handwriting){width:min(100%,420px);height:auto}
+.book .thumb .handwriting{height:auto;max-height:200px}
+.viewTop button.rowMode{padding:8px 12px;border-radius:20px;font-size:12px}
+@media(max-width:390px){.viewTop{left:12px;right:12px;font-size:11px}.viewTop button.rowMode{font-size:11px;padding:7px 10px}}
